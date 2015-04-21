@@ -12,7 +12,7 @@ In order to create a new nodemap you should
 
 2. Get [Raphaël](http://raphaeljs.com/) or use the version provided with this repository
 
-3. Include `nodemap.js` and `style.css`
+3. Include `nodemap.js` and `style.css` (_js files are not shrinked, it is recommended to do so in production use_)
 
 ```
 <!-- jQuery and UI for draggable nodes -->
