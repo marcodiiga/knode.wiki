@@ -85,4 +85,4 @@ var NODES_REPULSIVE_FACTOR = 460;
 var LINES_RESTORING_FACTOR = 8000;
 ```
 
-its style can be customized in the (style.css)[https://github.com/marcodiiga/knode/blob/master/style.css] file.
+its style can be customized in the [style.css](https://github.com/marcodiiga/knode/blob/master/style.css) file.
