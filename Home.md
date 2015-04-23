@@ -76,6 +76,12 @@ Nodes can be added by calling ```node.addChildNode(newNodeId_canBeNull, newNodeH
 
 The entire map area can be cleared with ```map.clearMap ();``` (cannot be undone).
 
+Callbacks (i.e. when a node element is clicked) can be configured with a simple
+
+```
+node.callback = function () { console.log("hello world, I was clicked"); };
+```
+
 ## Advanced configurations
 Configuring the map's physical behavior can be done in the [nodemap.js](https://github.com/marcodiiga/knode/blob/master/nodemap.js) header
 ```
@@ -85,4 +91,7 @@ var NODES_REPULSIVE_FACTOR = 460;
 var LINES_RESTORING_FACTOR = 8000;
 ```
 
-its style can be customized in the [style.css](https://github.com/marcodiiga/knode/blob/master/style.css) file.
+its style can be customized in the [style.css](https://github.com/marcodiiga/knode/blob/master/style.css) file. If access to the underlying jQuery selector for the node element is required, one might use
+```
+node.$element.addClass('parent');
+```
